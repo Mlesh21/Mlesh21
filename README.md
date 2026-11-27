@@ -18,7 +18,7 @@
 
 * ⭐ ☕ **[Анализ продаж кофейного бренда на Ozon (Q3 2025)](https://github.com/Mlesh21/ozon-coffee-sales-analytics)**
   > *End-to-end анализ 74 тыс. продаж (выручка 155,6 млн ₽): юнит-экономика, ABC-анализ, аудит акций/бустинга, логистика FBO и 4-страничный executive-дашборд с рекомендациями на +2,5–3,5 млн ₽/кв.*  
-  > Стек: Python, Pandas, NumPy, Power BI (DAX), ABC-анализ.
+  > **Стек:** Python, Pandas, NumPy, Power BI (DAX), ABC-анализ.
 
 * 🛒 **[Анализ продаж в розничной сети](https://github.com/Mlesh21/retail_sales_analysis)**
   > *Сегментация клиентов (RFM), анализ чеков, подготовка дашборда.*  
@@ -36,6 +36,6 @@
 
 ### 📫 Как со мной связаться:
 [![Telegram](https://img.shields.io/badge/Telegram-@Mlesh_me-blue?style=flat&logo=telegram)](https://t.me/Mlesh_me)
-[![Email](https://img.shields.io/badge/Email-ilya.strelkovskih@yandex.com-red?style=flat&logo=gmail)](mailto:ilya.strelkovskih@yandex.com)
+[![Email](https://img.shields.io/badge/Email-ilya.strelkovskih@yandex.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ilya.strelkovskih@yandex.com)
 
 *Спасибо, что заглянули! Буду рад фидбеку и предложениям.* ✨
