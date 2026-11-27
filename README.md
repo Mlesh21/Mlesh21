@@ -36,6 +36,6 @@
 
 ### 📫 Как со мной связаться:
 [![Telegram](https://img.shields.io/badge/Telegram-@Mlesh_me-blue?style=flat&logo=telegram)](https://t.me/Mlesh_me)
-[![Email](https://img.shields.io/badge/Email-ilya.strelkovskih@yandex.ru-red?style=flat&logo=gmail)](mailto:ilya.strelkovskih@yandex.ru)
+[![Email](https://img.shields.io/badge/Email-ilya.strelkovskih@yandex.com-red?style=flat&logo=gmail)](mailto:ilya.strelkovskih@yandex.com)
 
 *Спасибо, что заглянули! Буду рад фидбеку и предложениям.* ✨
